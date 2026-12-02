@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include "cube.h"
 #include "input.h"
+#include "render.h"
 
 #include <stdio.h>
 
@@ -21,7 +22,7 @@ void display_ui(Cube *cube)
            " - 'd' / 'e' : L  / L' (Left)\n"
            " - 'w' / 'o' : B  / B' (Back)\n"
            " - 'q'       : Exit\n\n");
-    print_facelet(cube);
+    render_3d(cube);
 }
 
 int main()

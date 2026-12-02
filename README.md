@@ -141,5 +141,37 @@ These are based on the controls in [csTimer](https://cstimer.net):
 ## Compiling
 
 ```bash
-gcc .\src\main.c .\src\cube.c .\src\input.c -I.\include -o .\output\rubiks_cube.exe
+gcc .\src\main.c .\src\cube.c .\src\input.c .\src\render.c -I.\include -o .\output\rubiks_cube.exe
+```
+
+```txt
+         + — — — — — + — — — — — + — — — — — +
+        /           /           /           /|
+       + — — — — — + — — — — — + — — — — — + |
+      /           /           /           /| |
+     /           /           /           / | |
+    + — — — — — + — — — — — + — — — — — +  | +
+   /           /           /           /|  |/|
+  /           /           /           / |  + |
+ /           /           /           /  | /| |
++ — — — — — + — — — — — + — — — — — +   |/ | |
+|           |           |           |   +  | +
+|           |           |           |  /|  |/|
+|           |           |           | / |  + |
+|           |           |           |/  | /| |
++ — — — — — + — — — — — + — — — — — +   |/ | |
+|           |           |           |   +  | +
+|           |           |           |  /|  |/
+|           |           |           | / |  +
+|           |           |           |/  | /
++ — — — — — + — — — — — + — — — — — +   |/
+|           |           |           |   +
+|           |           |           |  /
+|           |           |           | /
+|           |           |           |/
++ — — — — — + — — — — — + — — — — — +
+```
+
+```
+
 ```

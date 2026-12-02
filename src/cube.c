@@ -107,26 +107,26 @@ void turn_face_clockwise(char face, Cube *cube)
     turn_face_counter_clockwise(face, cube);
 }
 
-const char *get_color(char sticker)
-{
-    switch (sticker)
-    {
-    case 'U':
-        return COLOR_U;
-    case 'F':
-        return COLOR_F;
-    case 'R':
-        return COLOR_R;
-    case 'D':
-        return COLOR_D;
-    case 'L':
-        return COLOR_L;
-    case 'B':
-        return COLOR_B;
-    default:
-        return COLOR_RES;
-    }
-};
+// const char *get_color(char sticker)
+// {
+//     switch (sticker)
+//     {
+//     case 'U':
+//         return COLOR_U;
+//     case 'F':
+//         return COLOR_F;
+//     case 'R':
+//         return COLOR_R;
+//     case 'D':
+//         return COLOR_D;
+//     case 'L':
+//         return COLOR_L;
+//     case 'B':
+//         return COLOR_B;
+//     default:
+//         return COLOR_RES;
+//     }
+// };
 
 // TODO Use render.c to make a 3D cube instead
 void print_facelet(Cube *cube)
@@ -136,45 +136,45 @@ void print_facelet(Cube *cube)
     int f_offset = 9;
     int b_offset = 36;
 
-    printf("===CUBE STATE===\n");
-    // U face
-    for (int i = 0; i <= 6; i += 3)
-    {
-        printf("         [%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]\n",
-               get_color(s[i]), s[i],
-               get_color(s[i + 1]), s[i + 1],
-               get_color(s[i + 2]), s[i + 2]);
-    }
-    // L, F, R, B faces
-    for (int i = 9; i <= 15; i += 3)
-    {
-        printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]",
-               get_color(s[i + l_offset]), s[i + l_offset],
-               get_color(s[i + l_offset + 1]), s[i + l_offset + 1],
-               get_color(s[i + l_offset + 2]), s[i + l_offset + 2]);
+    // printf("===CUBE STATE===\n");
+    // // U face
+    // for (int i = 0; i <= 6; i += 3)
+    // {
+    //     printf("         [%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]\n",
+    //            get_color(s[i]), s[i],
+    //            get_color(s[i + 1]), s[i + 1],
+    //            get_color(s[i + 2]), s[i + 2]);
+    // }
+    // // L, F, R, B faces
+    // for (int i = 9; i <= 15; i += 3)
+    // {
+    //     printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]",
+    //            get_color(s[i + l_offset]), s[i + l_offset],
+    //            get_color(s[i + l_offset + 1]), s[i + l_offset + 1],
+    //            get_color(s[i + l_offset + 2]), s[i + l_offset + 2]);
 
-        printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]",
-               get_color(s[i + f_offset]), s[i + f_offset],
-               get_color(s[i + f_offset + 1]), s[i + f_offset + 1],
-               get_color(s[i + f_offset + 2]), s[i + f_offset + 2]);
+    //     printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]",
+    //            get_color(s[i + f_offset]), s[i + f_offset],
+    //            get_color(s[i + f_offset + 1]), s[i + f_offset + 1],
+    //            get_color(s[i + f_offset + 2]), s[i + f_offset + 2]);
 
-        printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]",
-               get_color(s[i]), s[i],
-               get_color(s[i + 1]), s[i + 1],
-               get_color(s[i + 2]), s[i + 2]);
+    //     printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]",
+    //            get_color(s[i]), s[i],
+    //            get_color(s[i + 1]), s[i + 1],
+    //            get_color(s[i + 2]), s[i + 2]);
 
-        printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]\n",
-               get_color(s[i + b_offset]), s[i + b_offset],
-               get_color(s[i + b_offset + 1]), s[i + b_offset + 1],
-               get_color(s[i + b_offset + 2]), s[i + b_offset + 2]);
-    }
-    // D face
-    for (int i = 27; i <= 33; i += 3)
-    {
-        printf("         [%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]\n",
-               get_color(s[i]), s[i],
-               get_color(s[i + 1]), s[i + 1],
-               get_color(s[i + 2]), s[i + 2]);
-    }
-    printf("================\n");
+    //     printf("[%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]\n",
+    //            get_color(s[i + b_offset]), s[i + b_offset],
+    //            get_color(s[i + b_offset + 1]), s[i + b_offset + 1],
+    //            get_color(s[i + b_offset + 2]), s[i + b_offset + 2]);
+    // }
+    // // D face
+    // for (int i = 27; i <= 33; i += 3)
+    // {
+    //     printf("         [%s%c" COLOR_RES "][%s%c" COLOR_RES "][%s%c" COLOR_RES "]\n",
+    //            get_color(s[i]), s[i],
+    //            get_color(s[i + 1]), s[i + 1],
+    //            get_color(s[i + 2]), s[i + 2]);
+    // }
+    // printf("================\n");
 }

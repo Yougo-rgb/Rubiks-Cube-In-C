@@ -4,6 +4,8 @@ Edge permutation, index: 1, 4, 7, 10
 Corner A permutation index: 0, 3, 6, 9
 Corner B permutation index: 2, 5, 8, 11
 */
+#ifndef CUBE_H
+#define CUBE_H
 #define F_FACE_LAYER_STICKER {U6, U7, U8, R0, R3, R6, D2, D1, D0, L8, L5, L2}
 #define R_FACE_LAYER_STICKER {U8, U5, U2, B0, B3, B6, D8, D5, D2, F8, F5, F2}
 #define U_FACE_LAYER_STICKER {B2, B1, B0, R2, R1, R0, F2, F1, F0, L2, L1, L0}
@@ -93,3 +95,4 @@ void turn_face_counter_clockwise(char face, Cube *cube);
 void turn_face_clockwise(char face, Cube *cube);
 void init_cube(Cube *cube);
 void print_facelet(Cube *cube);
+#endif

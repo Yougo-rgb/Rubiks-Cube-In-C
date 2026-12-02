@@ -10,4 +10,4 @@
 
 const char *get_color(char sticker);
 
-void render_3d(Cube *cube, char center_face);
+void render_3d(Cube *cube);
